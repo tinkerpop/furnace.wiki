@@ -18,7 +18,7 @@ Please join the Gremlin users group at "http://groups.google.com/group/gremlin-u
 
 * Introduction
 * Derived Graph Implementation
-* Single Machine Algorithms
+* Single Transaction Algorithms
  ** Clique Detection
   *** Bron-Kerbosch Algorithm
  ** Ranking and Scoring
