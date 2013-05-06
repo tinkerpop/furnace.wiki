@@ -1,8 +1,18 @@
 [[https://github.com/tinkerpop/furnace/raw/master/doc/images/furnace-logo.png|height=161px]]
 
-Furnace is a graph algorithms package for "Blueprints":http://blueprints.tinkerpop.com enabled graphs. There are numerous graph algorithms that have been developed over the history of graph theory and analysis. Unfortunately, most of these algorithms are designed for single-relational graphs. The purpose of Furnace is to expose property graphs (i.e. attributed, multi-relational graphs) to single-relational graph algorithms. In this way, developers are able to leverage high-level algorithms in their TinkerPop project.
+Furnace is a graph algorithms package for "Blueprints":http://blueprints.tinkerpop.com enabled graphs. There are numerous graph algorithms that have been developed over the history of graph theory and analysis. Most of these algorithms are designed for unlabeled, single-relational graphs. The purpose of Furnace is to expose property graphs (i.e. attributed, multi-relational graphs) to single-relational graph algorithms. Moreover, Furnace provides different graph algorithm implementations that are optimized for different graph computing scenarios -- e.g., single-machine graphs and distributed graphs.
 
 Please join the Gremlin users group at "http://groups.google.com/group/gremlin-users":http://groups.google.com/group/gremlin-users for all "TinkerPop":http://tinkerpop.com related discussions..
+
+==<hr/>==
+
+```xml
+<dependency>
+   <groupId>com.tinkerpop</groupId>
+   <artifactId>furnace</artifactId>
+   <version>0.1-SNAPSHOT</version>
+</dependency>
+```
 
 ==<hr/>==
 
@@ -28,3 +38,9 @@ Please join the Gremlin users group at "http://groups.google.com/group/gremlin-u
  ** [[Degree Distribution Generator]]
  ** [[Community Generator]]
  ** [[Distribution]]
+
+==<hr/>==
+
+==<hr/>==
+
+Furnace documentation is up to date with the current Furnace "codebase":http://github.com/tinkerpop/furnace/tree/master, not with the latest Furnace release.
