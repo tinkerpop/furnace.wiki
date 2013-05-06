@@ -41,6 +41,4 @@ Please join the Gremlin users group at "http://groups.google.com/group/gremlin-u
 
 ==<hr/>==
 
-==<hr/>==
-
 Furnace documentation is up to date with the current Furnace "codebase":http://github.com/tinkerpop/furnace/tree/master, not with the latest Furnace release.
