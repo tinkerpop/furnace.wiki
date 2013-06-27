@@ -14,6 +14,8 @@ Please join the Gremlin users group at "http://groups.google.com/group/gremlin-u
 </dependency>
 ```
 
+Snapshots can be obtained from "Sonatype":https://oss.sonatype.org/content/repositories/snapshots/  (see "Maven Repositories":https://github.com/tinkerpop/homepage/wiki/Maven-Repositories for more information).
+
 ==<hr/>==
 
 * Introduction
