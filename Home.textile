@@ -10,7 +10,7 @@ Please join the Gremlin users group at "http://groups.google.com/group/gremlin-u
 <dependency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>furnace</artifactId>
-   <version>0.1-SNAPSHOT</version>
+   <version>0.1.0-SNAPSHOT</version>
 </dependency>
 ```
 
