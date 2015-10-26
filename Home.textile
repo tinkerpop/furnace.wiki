@@ -1,5 +1,7 @@
 [[https://github.com/tinkerpop/furnace/raw/master/doc/images/furnace-logo.png|height=161px]]
 
+<a href="http://tinkerpop.com">[[https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/not-tinkerpop3-gremlin.png|height=200px|align=right|float]]</a> 
+
 *IMPORTANT* - TinkerPop is now a part of the Apache Software Foundation and "TinkerPop 3.x":http://tinkerpop.incubator.apache.org/ is the latest incarnation of The TinkerPop.  This project is TinkerPop 2.x and is in maintenance mode.  
 
 Furnace is a graph algorithms package for "Blueprints":http://blueprints.tinkerpop.com enabled graphs. There are numerous graph algorithms that have been developed over the history of graph theory and analysis. Most of these algorithms are designed for unlabeled, single-relational graphs. The purpose of Furnace is to expose property graphs (i.e. attributed, multi-relational graphs) to single-relational graph algorithms. Moreover, Furnace provides different graph algorithm implementations that are optimized for different graph computing scenarios -- e.g., single-machine graphs and distributed graphs.
